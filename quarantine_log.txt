@@ -1,0 +1,6 @@
+[2026-03-27 12:08:55] Quarantined Process -> Name: OmenInstallMonitor.exe, PID: 20632
+[2026-03-27 12:15:55] Quarantined Process -> Name: Code.exe, PID: 8968
+powershell.exe (PID: 20400) quarantined
+powershell.exe (PID: 14264) quarantined
+powershell.exe (PID: 10044) quarantined
+powershell.exe (PID: 9484) quarantined
